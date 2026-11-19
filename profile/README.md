@@ -10,7 +10,7 @@
   <a href="https://cisco-ai-defense.github.io/"><strong>Website</strong></a> &nbsp;&middot;&nbsp;
   <a href="https://cisco-ai-defense.github.io/docs"><strong>Docs</strong></a> &nbsp;&middot;&nbsp;
   <a href="https://blogs.cisco.com/tag/ai-security-2"><strong>Blog</strong></a> &nbsp;&middot;&nbsp;
-  <a href="https://discord.gg/cisco-ai-defense"><strong>Discord</strong></a> &nbsp;&middot;&nbsp;
+  <a href="https://discord.com/invite/nKWtDcXxtx"><strong>Discord</strong></a> &nbsp;&middot;&nbsp;
   <a href="https://arxiv.org/abs/2512.12921"><strong>Framework</strong></a>
 </p>
 
@@ -88,7 +88,7 @@ Selected publications from the team:
 
 ## Community
 
-- **Discord** — Join the [Cisco AI Defense Discord](https://discord.gg/cisco-ai-defense) for discussions, support, and announcements
+- **Discord** — Join the [Cisco AI Defense Discord](https://discord.com/invite/nKWtDcXxtx) for discussions, support, and announcements
 - **Blog** — Read our latest research and updates on the [Cisco AI Security Blog](https://blogs.cisco.com/tag/ai-security-2)
 - **Contributing** — We welcome contributions across all projects. Check individual repo `CONTRIBUTING.md` files for guidelines
 - **Security Issues** — Please report vulnerabilities responsibly through the process described in each repo's `SECURITY.md`
