@@ -11,7 +11,7 @@
   <a href="https://cisco-ai-defense.github.io/docs"><strong>Docs</strong></a> &nbsp;&middot;&nbsp;
   <a href="https://blogs.cisco.com/tag/ai-security-2"><strong>Blog</strong></a> &nbsp;&middot;&nbsp;
   <a href="https://discord.com/invite/nKWtDcXxtx"><strong>Discord</strong></a> &nbsp;&middot;&nbsp;
-  <a href="https://arxiv.org/abs/2512.12921"><strong>Framework</strong></a>
+  <a href="https://learn-cloudsecurity.cisco.com/ai-security-framework"><strong>Framework</strong></a>
 </p>
 
 ---
@@ -20,7 +20,8 @@
   <a href="https://github.com/cisco-ai-defense/defenseclaw"><img src="https://img.shields.io/github/stars/cisco-ai-defense/defenseclaw?style=for-the-badge&logo=github&label=DefenseClaw&color=58a6ff" alt="DefenseClaw stars"></a>&nbsp;
   <a href="https://github.com/cisco-ai-defense/mcp-scanner"><img src="https://img.shields.io/github/stars/cisco-ai-defense/mcp-scanner?style=for-the-badge&logo=github&label=MCP%20Scanner&color=58a6ff" alt="MCP Scanner stars"></a>&nbsp;
   <a href="https://github.com/cisco-ai-defense/skill-scanner"><img src="https://img.shields.io/github/stars/cisco-ai-defense/skill-scanner?style=for-the-badge&logo=github&label=Skill%20Scanner&color=58a6ff" alt="Skill Scanner stars"></a>&nbsp;
-  <a href="https://github.com/cisco-ai-defense/a2a-scanner"><img src="https://img.shields.io/github/stars/cisco-ai-defense/a2a-scanner?style=for-the-badge&logo=github&label=A2A%20Scanner&color=58a6ff" alt="A2A Scanner stars"></a>
+  <a href="https://github.com/cisco-ai-defense/a2a-scanner"><img src="https://img.shields.io/github/stars/cisco-ai-defense/a2a-scanner?style=for-the-badge&logo=github&label=A2A%20Scanner&color=58a6ff" alt="A2A Scanner stars"></a>&nbsp;
+  <a href="https://github.com/cisco-ai-defense/project-quarry"><img src="https://img.shields.io/github/stars/cisco-ai-defense/project-quarry?style=for-the-badge&logo=github&label=Project%20Quarry&color=58a6ff" alt="Project Quarry stars"></a>
 </p>
 <p align="center">
   <a href="https://github.com/cisco-ai-defense/aibom"><img src="https://img.shields.io/github/stars/cisco-ai-defense/aibom?style=for-the-badge&logo=github&label=AI%20BOM&color=58a6ff" alt="AI BOM stars"></a>&nbsp;
@@ -34,7 +35,7 @@
 
 This organization hosts the open-source projects from the [Cisco AI Defense](https://www.cisco.com/site/us/en/products/security/ai-defense/index.html) team — AI security scanners, developer tools, and research that complement the enterprise Cisco AI Defense platform. These projects are built to help the broader community secure AI agents, MCP servers, model supply chains, and LLM applications.
 
-Our work is guided by the [Integrated AI Security and Safety Framework](https://arxiv.org/abs/2512.12921), a unified taxonomy that maps AI security and safety threats across modalities, agents, pipelines, and the broader ecosystem.
+Our work is guided by the [Integrated AI Security and Safety Framework](https://learn-cloudsecurity.cisco.com/ai-security-framework), a unified taxonomy that maps AI security and safety threats across modalities, agents, pipelines, and the broader ecosystem. Learn more [here](https://blogs.cisco.com/ai/security-framework-v2). Navigate the [taxonomy](https://learn-cloudsecurity.cisco.com/ai-security-framework).
 
 ## Projects
 
@@ -65,7 +66,9 @@ Our work is guided by the [Integrated AI Security and Safety Framework](https://
 | **[IDE AI Security Scanner](https://cisco-ai-defense.github.io/docs/ai-security-scanner)** | VS Code extension for scanning MCP servers, agent skills, and generating secure AI code with CodeGuard. | [Docs](https://cisco-ai-defense.github.io/docs/ai-security-scanner) |
 | **[AI Defense Hybrid](https://github.com/cisco-ai-defense/ai-defense-hybrid)** | Infrastructure templates for deploying Cisco AI Defense hybrid deployments on AWS EKS. | [Docs](https://cisco-ai-defense.github.io/docs/ai-defense-hybrid) |
 
-## Framework
+## AI Security Resources
+
+### Integrated AI Security and Safety Framework
 
 <a href="https://arxiv.org/abs/2512.12921">
   <img src="https://img.shields.io/badge/arXiv-2512.12921-b31b1b?style=flat-square&logo=arxiv" alt="arXiv">
@@ -74,6 +77,16 @@ Our work is guided by the [Integrated AI Security and Safety Framework](https://
 The **Integrated AI Security and Safety Framework** provides a lifecycle-aware taxonomy that maps AI threats across modalities, agents, pipelines, and the broader ecosystem. It serves as the foundation for all Cisco AI Defense tooling and has been operationalized through the [AIUC-1 standard](https://blogs.cisco.com/ai/aiuc-1-operationalizes-ciscos-ai-security-framework).
 
 > [Read the paper](https://arxiv.org/abs/2512.12921) &nbsp;&middot;&nbsp; [Explore the taxonomy](https://learn-cloudsecurity.cisco.com/ai-security-framework)
+
+### LLM Security Leaderboard
+
+The [LLM Security Leaderboard](https://leaderboard.aidefense.cisco.com/) ranks models by how well they resist adversarial attacks across text, image, and audio, tested without additional guardrails.
+
+### AI Supply Chain Provenance Explorer
+
+The [AI Supply Chain Provenance Explorer](https://provenance.aidefense.cisco.com/) catalogs open models with lineage, provider context, licensing restrictions, and security findings for evaluation before use.
+
+### Model Provenance Constitution
 
 The **[Model Provenance Constitution](https://github.com/cisco-ai-defense/model-provenance-kit/blob/main/docs/constitution/model_provenance_constitution.md)** formally defines what constitutes a provenance relationship between ML models covering weight derivation, distillation, merging, and mechanical transforms and establishes the boundary conditions and decision logic used by [Model Provenance Kit](https://github.com/cisco-ai-defense/model-provenance-kit).
 
