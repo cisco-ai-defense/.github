@@ -68,6 +68,8 @@ Our work is guided by the [Integrated AI Security and Safety Framework](https://
 
 ## AI Security Resources
 
+### Integrated AI Security and Safety Framework
+
 <a href="https://arxiv.org/abs/2512.12921">
   <img src="https://img.shields.io/badge/arXiv-2512.12921-b31b1b?style=flat-square&logo=arxiv" alt="arXiv">
 </a>
@@ -76,7 +78,15 @@ The **Integrated AI Security and Safety Framework** provides a lifecycle-aware t
 
 > [Read the paper](https://arxiv.org/abs/2512.12921) &nbsp;&middot;&nbsp; [Explore the taxonomy](https://learn-cloudsecurity.cisco.com/ai-security-framework)
 
-[LLM Security Leaderboard](https://leaderboard.aidefense.cisco.com/) &nbsp;&middot;&nbsp; [AI Supply Chain Provenance Explorer](https://provenance.aidefense.cisco.com/)
+### LLM Security Leaderboard
+
+The [LLM Security Leaderboard](https://leaderboard.aidefense.cisco.com/) ranks models by how well they resist adversarial attacks across text, image, and audio, tested without additional guardrails.
+
+### AI Supply Chain Provenance Explorer
+
+The [AI Supply Chain Provenance Explorer](https://provenance.aidefense.cisco.com/) catalogs open models with lineage, provider context, licensing restrictions, and security findings for evaluation before use.
+
+### Model Provenance Constitution
 
 The **[Model Provenance Constitution](https://github.com/cisco-ai-defense/model-provenance-kit/blob/main/docs/constitution/model_provenance_constitution.md)** formally defines what constitutes a provenance relationship between ML models covering weight derivation, distillation, merging, and mechanical transforms and establishes the boundary conditions and decision logic used by [Model Provenance Kit](https://github.com/cisco-ai-defense/model-provenance-kit).
 
